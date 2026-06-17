@@ -1,0 +1,343 @@
+/* ====================================
+   GLOBAL STYLES
+==================================== */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+a{
+    text-decoration: none;
+}
+
+img{
+    max-width: 100%;
+}
+
+/* ====================================
+   NAVBAR
+==================================== */
+
+.navbar{
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.navbar-brand{
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.nav-link{
+    font-weight: 500;
+}
+
+.nav-link:hover{
+    color: #0d6efd !important;
+}
+
+/* ====================================
+   HERO SECTION
+==================================== */
+
+.hero-section{
+    border-radius: 25px;
+    overflow: hidden;
+}
+
+.hero-section h1{
+    font-weight: 700;
+}
+
+.hero-section p{
+    font-size: 18px;
+}
+
+/* ====================================
+   CARDS
+==================================== */
+
+.card{
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+}
+
+.card:hover{
+    transform: translateY(-8px);
+}
+
+.card-body{
+    padding: 25px;
+}
+
+/* ====================================
+   PRODUCT CARDS
+==================================== */
+
+.product-card{
+    height: 100%;
+}
+
+.product-image{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.price{
+    font-size: 24px;
+    font-weight: bold;
+    color: #198754;
+}
+
+.stock-badge{
+    font-size: 13px;
+    padding: 8px 12px;
+    border-radius: 20px;
+}
+
+/* ====================================
+   BUTTONS
+==================================== */
+
+.btn{
+    border-radius: 10px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.btn:hover{
+    transform: translateY(-2px);
+}
+
+.btn-lg{
+    padding: 12px 20px;
+}
+
+.btn-primary{
+    background-color: #0d6efd;
+}
+
+.btn-success{
+    background-color: #198754;
+}
+
+.btn-danger{
+    background-color: #dc3545;
+}
+
+.btn-warning{
+    color: #fff;
+}
+
+/* ====================================
+   FORMS
+==================================== */
+
+.form-control,
+.form-select{
+    height: 50px;
+    border-radius: 12px;
+    border: 1px solid #ced4da;
+}
+
+.form-control:focus,
+.form-select:focus{
+    box-shadow: none;
+    border-color: #0d6efd;
+}
+
+textarea.form-control{
+    height: auto;
+}
+
+/* ====================================
+   TABLES
+==================================== */
+
+.table{
+    vertical-align: middle;
+}
+
+.table thead{
+    background-color: #212529;
+    color: white;
+}
+
+.table th,
+.table td{
+    padding: 15px;
+}
+
+/* ====================================
+   DASHBOARD STAT CARDS
+==================================== */
+
+.stat-card{
+    border-radius: 20px;
+    color: white;
+    padding: 30px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.stat-card h2{
+    font-weight: bold;
+}
+
+.stat-icon{
+    font-size: 45px;
+    opacity: 0.3;
+}
+
+/* ====================================
+   CART & CHECKOUT
+==================================== */
+
+.summary-box,
+.cart-box,
+.checkout-box{
+    background: white;
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.cart-image{
+    width: 80px;
+    height: 80px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+/* ====================================
+   PRODUCT DETAILS
+==================================== */
+
+.details-card{
+    border-radius: 25px;
+    overflow: hidden;
+}
+
+.details-image{
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+.details-content{
+    padding: 40px;
+}
+
+/* ====================================
+   EMPTY STATES
+==================================== */
+
+.empty-state{
+    background: white;
+    border-radius: 20px;
+    padding: 60px 30px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.empty-state i{
+    font-size: 70px;
+    color: #adb5bd;
+    margin-bottom: 20px;
+}
+
+/* ====================================
+   ALERTS
+==================================== */
+
+.alert{
+    border-radius: 12px;
+}
+
+/* ====================================
+   FOOTER
+==================================== */
+
+footer{
+    background-color: #212529;
+    color: white;
+    padding: 20px 0;
+    margin-top: 50px;
+}
+
+footer i{
+    font-size: 20px;
+    margin: 0 10px;
+    cursor: pointer;
+}
+
+footer i:hover{
+    color: #0d6efd;
+}
+
+/* ====================================
+   LOGIN & REGISTER
+==================================== */
+
+.auth-card{
+    max-width: 500px;
+    margin: auto;
+    border-radius: 25px;
+}
+
+.auth-icon{
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    color: white;
+    font-size: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+}
+
+/* ====================================
+   RESPONSIVE
+==================================== */
+
+@media(max-width: 768px){
+
+    .hero-section{
+        text-align: center;
+    }
+
+    .hero-section h1{
+        font-size: 32px;
+    }
+
+    .card-body{
+        padding: 20px;
+    }
+
+    .details-image{
+        height: 300px;
+    }
+
+    .table th,
+    .table td{
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    .btn{
+        font-size: 14px;
+    }
+
+}
